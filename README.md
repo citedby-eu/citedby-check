@@ -202,6 +202,8 @@ citedby-check yoursite.com --json --fail-on never | jq -e '[.checks[] | select(.
 
 The full audit crawls your site up to your plan's page limit and gives the exact fix for each problem: https://citedby.eu/?utm_source=github&utm_medium=referral&utm_campaign=citedbycheck_202610&utm_content=readme_01
 
+Partner programme: 30% of what each client you send pays, excl. VAT, 12 months on plans: [citedby.eu/partners](https://citedby.eu/partners?utm_source=github&utm_medium=directory&utm_campaign=partners_202612&utm_content=res17187_02)
+
 ## Development
 
 ```sh
